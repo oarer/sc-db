@@ -3295,14 +3295,14 @@
             "type": "text",
             "text": {
               "type": "translation",
-              "key": "weapon.tooltip.bullet.low_penetration",
+              "key": "weapon.tooltip.bullet.high_penetration",
               "args": {},
               "lines": {
-                "ru": "Низкая пробиваемость",
-                "en": "Low penetration",
-                "es": "Penetración baja",
-                "fr": "Faible pénétration",
-                "ko": "낮은 관통력"
+                "ru": "Высокая пробиваемость",
+                "en": "High penetration",
+                "es": "Penetración alta",
+                "fr": "Forte pénétration",
+                "ko": "높은 관통력"
               }
             }
           }
@@ -3365,14 +3365,14 @@
                 "ko": "출혈"
               }
             },
-            "value": 1,
+            "value": 2.5,
             "formatted": {
               "value": {
-                "ru": "+1%",
-                "en": "+1%",
-                "es": "+1 %",
-                "fr": "+1%",
-                "ko": "+1%"
+                "ru": "+2,5%",
+                "en": "+2.5%",
+                "es": "+2,5 %",
+                "fr": "+2,5%",
+                "ko": "+2.5%"
               },
               "nameColor": "53C353",
               "valueColor": "53C353"
@@ -5873,33 +5873,6 @@
                 "ko": "낮은 관통력"
               }
             }
-          },
-          {
-            "type": "numeric",
-            "name": {
-              "type": "translation",
-              "key": "core.tooltip.stat_name.damage_type.tear",
-              "args": {},
-              "lines": {
-                "ru": "Урон от разрыва",
-                "en": "Laceration damage",
-                "es": "Daño de laceración",
-                "fr": "Dégâts de lacération",
-                "ko": "열상 피해량"
-              }
-            },
-            "value": 16,
-            "formatted": {
-              "value": {
-                "ru": "16%",
-                "en": "16%",
-                "es": "16 %",
-                "fr": "16%",
-                "ko": "16%"
-              },
-              "nameColor": "F1AA21",
-              "valueColor": "F1AA21"
-            }
           }
         ]
       },
@@ -5950,6 +5923,33 @@
             "type": "numeric",
             "name": {
               "type": "translation",
+              "key": "weapon.tooltip.bullet.stat_name.damage",
+              "args": {},
+              "lines": {
+                "ru": "Урон",
+                "en": "Damage",
+                "es": "Daño",
+                "fr": "Dégâts",
+                "ko": "피해"
+              }
+            },
+            "value": 22.500002,
+            "formatted": {
+              "value": {
+                "ru": "+22,5%",
+                "en": "+22.5%",
+                "es": "+22,5 %",
+                "fr": "+22,5%",
+                "ko": "+22.5%"
+              },
+              "nameColor": "53C353",
+              "valueColor": "53C353"
+            }
+          },
+          {
+            "type": "numeric",
+            "name": {
+              "type": "translation",
               "key": "weapon.tooltip.bullet.stat_name.piercing",
               "args": {},
               "lines": {
@@ -5960,14 +5960,14 @@
                 "ko": "방어구 관통력"
               }
             },
-            "value": -20,
+            "value": -6.75,
             "formatted": {
               "value": {
-                "ru": "-20%",
-                "en": "-20%",
-                "es": "-20 %",
-                "fr": "-20%",
-                "ko": "-20%"
+                "ru": "-6,75%",
+                "en": "-6.75%",
+                "es": "-6,75 %",
+                "fr": "-6,75%",
+                "ko": "-6.75%"
               },
               "nameColor": "C15252",
               "valueColor": "C15252"
@@ -5987,14 +5987,14 @@
                 "ko": "출혈"
               }
             },
-            "value": 20,
+            "value": 10,
             "formatted": {
               "value": {
-                "ru": "+20%",
-                "en": "+20%",
-                "es": "+20 %",
-                "fr": "+20%",
-                "ko": "+20%"
+                "ru": "+10%",
+                "en": "+10%",
+                "es": "+10 %",
+                "fr": "+10%",
+                "ko": "+10%"
               },
               "nameColor": "53C353",
               "valueColor": "53C353"
@@ -6014,14 +6014,14 @@
                 "ko": "저지력"
               }
             },
-            "value": 50,
+            "value": 70,
             "formatted": {
               "value": {
-                "ru": "+50",
-                "en": "+50",
-                "es": "+50",
-                "fr": "+50",
-                "ko": "+50"
+                "ru": "+70",
+                "en": "+70",
+                "es": "+70",
+                "fr": "+70",
+                "ko": "+70"
               },
               "nameColor": "53C353",
               "valueColor": "53C353"
@@ -6041,17 +6041,71 @@
                 "ko": "장갑판 관통"
               }
             },
-            "value": -10,
+            "value": -15.000001,
             "formatted": {
               "value": {
-                "ru": "-10%",
-                "en": "-10%",
-                "es": "-10 %",
-                "fr": "-10%",
-                "ko": "-10%"
+                "ru": "-15%",
+                "en": "-15%",
+                "es": "-15 %",
+                "fr": "-15%",
+                "ko": "-15%"
               },
               "nameColor": "C15252",
               "valueColor": "C15252"
+            }
+          },
+          {
+            "type": "numeric",
+            "name": {
+              "type": "translation",
+              "key": "weapon.stat_factor.armor_plate_damage",
+              "args": {},
+              "lines": {
+                "ru": "Урон по прочности пластин",
+                "en": "Plate durability damage",
+                "es": "Daño a la durabilidad de las placas",
+                "fr": "Dégâts à la durabilité des plaques",
+                "ko": "장갑판 내구도 피해"
+              }
+            },
+            "value": -30.000002,
+            "formatted": {
+              "value": {
+                "ru": "-30%",
+                "en": "-30%",
+                "es": "-30 %",
+                "fr": "-30%",
+                "ko": "-30%"
+              },
+              "nameColor": "C15252",
+              "valueColor": "C15252"
+            }
+          },
+          {
+            "type": "numeric",
+            "name": {
+              "type": "translation",
+              "key": "weapon.stat_factor.limbs_damage_modifier",
+              "args": {},
+              "lines": {
+                "ru": "Модификатор урона по конечностям",
+                "en": "Limb damage modifier",
+                "es": "Modificador de daño en extremidades",
+                "fr": "Modificateur des dégâts aux membres",
+                "ko": "사지 피해 보정치"
+              }
+            },
+            "value": 29.999996,
+            "formatted": {
+              "value": {
+                "ru": "+30%",
+                "en": "+30%",
+                "es": "+30 %",
+                "fr": "+30%",
+                "ko": "+30%"
+              },
+              "nameColor": "53C353",
+              "valueColor": "53C353"
             }
           }
         ]
@@ -13010,14 +13064,14 @@
             "type": "text",
             "text": {
               "type": "translation",
-              "key": "weapon.tooltip.bullet.bullet_type.special",
+              "key": "weapon.tooltip.bullet.bullet_type.incendiary",
               "args": {},
               "lines": {
-                "ru": "Особый патрон",
-                "en": "Special Round",
-                "es": "Munición especial",
-                "fr": "Cartouche spéciale",
-                "ko": "특수탄"
+                "ru": "Зажигательный патрон",
+                "en": "Incendiary Round",
+                "es": "Munición incendiaria",
+                "fr": "Cartouche incendiaire",
+                "ko": "소이탄"
               }
             }
           },
@@ -13025,42 +13079,15 @@
             "type": "text",
             "text": {
               "type": "translation",
-              "key": "weapon.tooltip.bullet.low_penetration",
+              "key": "weapon.tooltip.bullet.high_penetration",
               "args": {},
               "lines": {
-                "ru": "Низкая пробиваемость",
-                "en": "Low penetration",
-                "es": "Penetración baja",
-                "fr": "Faible pénétration",
-                "ko": "낮은 관통력"
+                "ru": "Высокая пробиваемость",
+                "en": "High penetration",
+                "es": "Penetración alta",
+                "fr": "Forte pénétration",
+                "ko": "높은 관통력"
               }
-            }
-          },
-          {
-            "type": "numeric",
-            "name": {
-              "type": "translation",
-              "key": "core.tooltip.stat_name.damage_type.explosion",
-              "args": {},
-              "lines": {
-                "ru": "Урон от взрыва",
-                "en": "Explosion damage",
-                "es": "Daño de explosión",
-                "fr": "Dégâts d'explosion",
-                "ko": "폭발 피해량"
-              }
-            },
-            "value": 17.5,
-            "formatted": {
-              "value": {
-                "ru": "17,5%",
-                "en": "17.5%",
-                "es": "17,5 %",
-                "fr": "17,5%",
-                "ko": "17.5%"
-              },
-              "nameColor": "F1AA21",
-              "valueColor": "F1AA21"
             }
           }
         ]
@@ -13112,6 +13139,33 @@
             "type": "numeric",
             "name": {
               "type": "translation",
+              "key": "weapon.tooltip.bullet.stat_name.damage",
+              "args": {},
+              "lines": {
+                "ru": "Урон",
+                "en": "Damage",
+                "es": "Daño",
+                "fr": "Dégâts",
+                "ko": "피해"
+              }
+            },
+            "value": 8.49998,
+            "formatted": {
+              "value": {
+                "ru": "+8,5%",
+                "en": "+8.5%",
+                "es": "+8,5 %",
+                "fr": "+8,5%",
+                "ko": "+8.5%"
+              },
+              "nameColor": "53C353",
+              "valueColor": "53C353"
+            }
+          },
+          {
+            "type": "numeric",
+            "name": {
+              "type": "translation",
               "key": "weapon.tooltip.bullet.stat_name.piercing",
               "args": {},
               "lines": {
@@ -13122,17 +13176,17 @@
                 "ko": "방어구 관통력"
               }
             },
-            "value": -20,
+            "value": 6,
             "formatted": {
               "value": {
-                "ru": "-20%",
-                "en": "-20%",
-                "es": "-20 %",
-                "fr": "-20%",
-                "ko": "-20%"
+                "ru": "+6%",
+                "en": "+6%",
+                "es": "+6 %",
+                "fr": "+6%",
+                "ko": "+6%"
               },
-              "nameColor": "C15252",
-              "valueColor": "C15252"
+              "nameColor": "53C353",
+              "valueColor": "53C353"
             }
           },
           {
@@ -13149,14 +13203,41 @@
                 "ko": "출혈"
               }
             },
-            "value": 1,
+            "value": -100,
             "formatted": {
               "value": {
-                "ru": "+1%",
-                "en": "+1%",
-                "es": "+1 %",
-                "fr": "+1%",
-                "ko": "+1%"
+                "ru": "-100%",
+                "en": "-100%",
+                "es": "-100 %",
+                "fr": "-100%",
+                "ko": "-100%"
+              },
+              "nameColor": "C15252",
+              "valueColor": "C15252"
+            }
+          },
+          {
+            "type": "numeric",
+            "name": {
+              "type": "translation",
+              "key": "weapon.tooltip.bullet.stat_name.combustion",
+              "args": {},
+              "lines": {
+                "ru": "Горение",
+                "en": "Burning",
+                "es": "Quemadura",
+                "fr": "Combustion",
+                "ko": "발화"
+              }
+            },
+            "value": 100,
+            "formatted": {
+              "value": {
+                "ru": "+100%",
+                "en": "+100%",
+                "es": "+100 %",
+                "fr": "+100%",
+                "ko": "+100%"
               },
               "nameColor": "53C353",
               "valueColor": "53C353"
@@ -13176,44 +13257,17 @@
                 "ko": "저지력"
               }
             },
-            "value": 59.999996,
+            "value": 55,
             "formatted": {
               "value": {
-                "ru": "+60",
-                "en": "+60",
-                "es": "+60",
-                "fr": "+60",
-                "ko": "+60"
+                "ru": "+55",
+                "en": "+55",
+                "es": "+55",
+                "fr": "+55",
+                "ko": "+55"
               },
               "nameColor": "53C353",
               "valueColor": "53C353"
-            }
-          },
-          {
-            "type": "numeric",
-            "name": {
-              "type": "translation",
-              "key": "weapon.tooltip.bullet.stat_name.plate_penetrating",
-              "args": {},
-              "lines": {
-                "ru": "Пробитие пластин",
-                "en": "Plate penetration",
-                "es": "Perforación de placas",
-                "fr": "Perforation des plaques",
-                "ko": "장갑판 관통"
-              }
-            },
-            "value": -10,
-            "formatted": {
-              "value": {
-                "ru": "-10%",
-                "en": "-10%",
-                "es": "-10 %",
-                "fr": "-10%",
-                "ko": "-10%"
-              },
-              "nameColor": "C15252",
-              "valueColor": "C15252"
             }
           }
         ]
@@ -18212,14 +18266,14 @@
             "type": "text",
             "text": {
               "type": "translation",
-              "key": "weapon.tooltip.bullet.low_penetration",
+              "key": "weapon.tooltip.bullet.high_penetration",
               "args": {},
               "lines": {
-                "ru": "Низкая пробиваемость",
-                "en": "Low penetration",
-                "es": "Penetración baja",
-                "fr": "Faible pénétration",
-                "ko": "낮은 관통력"
+                "ru": "Высокая пробиваемость",
+                "en": "High penetration",
+                "es": "Penetración alta",
+                "fr": "Forte pénétration",
+                "ko": "높은 관통력"
               }
             }
           }
@@ -18282,14 +18336,14 @@
                 "ko": "방어구 관통력"
               }
             },
-            "value": 10,
+            "value": 16.5,
             "formatted": {
               "value": {
-                "ru": "+10%",
-                "en": "+10%",
-                "es": "+10 %",
-                "fr": "+10%",
-                "ko": "+10%"
+                "ru": "+16,5%",
+                "en": "+16.5%",
+                "es": "+16,5 %",
+                "fr": "+16,5%",
+                "ko": "+16.5%"
               },
               "nameColor": "53C353",
               "valueColor": "53C353"
@@ -18309,14 +18363,14 @@
                 "ko": "출혈"
               }
             },
-            "value": 1,
+            "value": 5,
             "formatted": {
               "value": {
-                "ru": "+1%",
-                "en": "+1%",
-                "es": "+1 %",
-                "fr": "+1%",
-                "ko": "+1%"
+                "ru": "+5%",
+                "en": "+5%",
+                "es": "+5 %",
+                "fr": "+5%",
+                "ko": "+5%"
               },
               "nameColor": "53C353",
               "valueColor": "53C353"
@@ -18336,14 +18390,14 @@
                 "ko": "저지력"
               }
             },
-            "value": 39.999996,
+            "value": 65,
             "formatted": {
               "value": {
-                "ru": "+40",
-                "en": "+40",
-                "es": "+40",
-                "fr": "+40",
-                "ko": "+40"
+                "ru": "+65",
+                "en": "+65",
+                "es": "+65",
+                "fr": "+65",
+                "ko": "+65"
               },
               "nameColor": "53C353",
               "valueColor": "53C353"
@@ -23765,14 +23819,14 @@
             "type": "text",
             "text": {
               "type": "translation",
-              "key": "weapon.tooltip.bullet.low_penetration",
+              "key": "weapon.tooltip.bullet.high_penetration",
               "args": {},
               "lines": {
-                "ru": "Низкая пробиваемость",
-                "en": "Low penetration",
-                "es": "Penetración baja",
-                "fr": "Faible pénétration",
-                "ko": "낮은 관통력"
+                "ru": "Высокая пробиваемость",
+                "en": "High penetration",
+                "es": "Penetración alta",
+                "fr": "Forte pénétration",
+                "ko": "높은 관통력"
               }
             }
           }
@@ -23821,6 +23875,33 @@
           "text": ""
         },
         "elements": [
+          {
+            "type": "numeric",
+            "name": {
+              "type": "translation",
+              "key": "weapon.tooltip.bullet.stat_name.damage",
+              "args": {},
+              "lines": {
+                "ru": "Урон",
+                "en": "Damage",
+                "es": "Daño",
+                "fr": "Dégâts",
+                "ko": "피해"
+              }
+            },
+            "value": 4.249978,
+            "formatted": {
+              "value": {
+                "ru": "+4,25%",
+                "en": "+4.25%",
+                "es": "+4,25 %",
+                "fr": "+4,25%",
+                "ko": "+4.25%"
+              },
+              "nameColor": "53C353",
+              "valueColor": "53C353"
+            }
+          },
           {
             "type": "numeric",
             "name": {
@@ -23916,14 +23997,14 @@
                 "ko": "저지력"
               }
             },
-            "value": 50,
+            "value": 45,
             "formatted": {
               "value": {
-                "ru": "+50",
-                "en": "+50",
-                "es": "+50",
-                "fr": "+50",
-                "ko": "+50"
+                "ru": "+45",
+                "en": "+45",
+                "es": "+45",
+                "fr": "+45",
+                "ko": "+45"
               },
               "nameColor": "53C353",
               "valueColor": "53C353"
@@ -24315,14 +24396,14 @@
             "type": "text",
             "text": {
               "type": "translation",
-              "key": "weapon.tooltip.bullet.low_penetration",
+              "key": "weapon.tooltip.bullet.high_penetration",
               "args": {},
               "lines": {
-                "ru": "Низкая пробиваемость",
-                "en": "Low penetration",
-                "es": "Penetración baja",
-                "fr": "Faible pénétration",
-                "ko": "낮은 관통력"
+                "ru": "Высокая пробиваемость",
+                "en": "High penetration",
+                "es": "Penetración alta",
+                "fr": "Forte pénétration",
+                "ko": "높은 관통력"
               }
             }
           }
@@ -24385,14 +24466,14 @@
                 "ko": "방어구 관통력"
               }
             },
-            "value": 5,
+            "value": 6,
             "formatted": {
               "value": {
-                "ru": "+5%",
-                "en": "+5%",
-                "es": "+5 %",
-                "fr": "+5%",
-                "ko": "+5%"
+                "ru": "+6%",
+                "en": "+6%",
+                "es": "+6 %",
+                "fr": "+6%",
+                "ko": "+6%"
               },
               "nameColor": "53C353",
               "valueColor": "53C353"
@@ -24412,14 +24493,14 @@
                 "ko": "출혈"
               }
             },
-            "value": 1,
+            "value": 5,
             "formatted": {
               "value": {
-                "ru": "+1%",
-                "en": "+1%",
-                "es": "+1 %",
-                "fr": "+1%",
-                "ko": "+1%"
+                "ru": "+5%",
+                "en": "+5%",
+                "es": "+5 %",
+                "fr": "+5%",
+                "ko": "+5%"
               },
               "nameColor": "53C353",
               "valueColor": "53C353"
@@ -24439,14 +24520,14 @@
                 "ko": "저지력"
               }
             },
-            "value": 39.999996,
+            "value": 45,
             "formatted": {
               "value": {
-                "ru": "+40",
-                "en": "+40",
-                "es": "+40",
-                "fr": "+40",
-                "ko": "+40"
+                "ru": "+45",
+                "en": "+45",
+                "es": "+45",
+                "fr": "+45",
+                "ko": "+45"
               },
               "nameColor": "53C353",
               "valueColor": "53C353"
