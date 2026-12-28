@@ -26,7 +26,7 @@ export const LISTING_GROUPS = {
 		"items/attachment/other",
 		"items/uno/attachment",
 	],
-	grenades: ["items/uno/grenade"],
+	grenades: ["items/grenade", "items/uno/grenade"],
 	misc: ["items/uno/misc"],
 	other: ["items/uno/other"],
 	weaponModules: ["items/uno/weapon_modules"],

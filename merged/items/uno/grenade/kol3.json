@@ -29,81 +29,81 @@
           "type": "numeric",
           "name": {
             "type": "translation",
-            "key": "core.tooltip.info.weight",
+            "key": "weapon.grenade.frag.stats.info.explosion_strength",
             "args": {},
             "lines": {
-              "ru": "Вес",
-              "en": "Weight",
-              "es": "Peso",
-              "fr": "Poids",
-              "ko": "무게"
+              "ru": "Урон в центре",
+              "en": "Damage at center",
+              "es": "Daño en el centro",
+              "fr": "Dégâts au centre",
+              "ko": "중심부 피해"
             }
           },
-          "value": 0,
+          "value": 1,
           "formatted": {
             "value": {
-              "ru": "0 кг",
-              "en": "0 kg",
-              "es": "0 kg",
-              "fr": "0 kg",
-              "ko": "0 kg"
+              "ru": "1 ед",
+              "en": "1 unit(s)",
+              "es": "1 unidad(es)",
+              "fr": "1 unité(s)",
+              "ko": "1 유닛"
             },
             "nameColor": "838383",
-            "valueColor": "838383"
+            "valueColor": "EEEEEE"
           }
         },
         {
           "type": "numeric",
           "name": {
             "type": "translation",
-            "key": "core.tooltip.info.durability",
+            "key": "weapon.grenade.frag.stats.info.lifetime",
             "args": {},
             "lines": {
-              "ru": "Прочность",
-              "en": "Durability",
-              "es": "Durabilidad",
-              "fr": "Durabilité",
-              "ko": "내구도"
+              "ru": "Время до взрыва",
+              "en": "Time until detonation",
+              "es": "Tiempo hasta la detonación",
+              "fr": "Temps avant explosion",
+              "ko": "폭발까지 걸리는 시간"
             }
           },
-          "value": 100,
+          "value": 12,
           "formatted": {
             "value": {
-              "ru": "100%",
-              "en": "100%",
-              "es": "100%",
-              "fr": "100%",
-              "ko": "100%"
+              "ru": "12 с",
+              "en": "12 sec",
+              "es": "12 s",
+              "fr": "12 s",
+              "ko": "12초"
             },
             "nameColor": "838383",
-            "valueColor": "838383"
+            "valueColor": "EEEEEE"
           }
         },
         {
           "type": "numeric",
           "name": {
             "type": "translation",
-            "key": "core.tooltip.info.max_durability",
+            "key": "weapon.grenade.frag.stats.info.explosion_size",
             "args": {},
             "lines": {
-              "ru": "Макс. прочность",
-              "en": "Max. durability",
-              "es": "Durabilidad máx.",
-              "fr": "Durabilité Max.",
-              "ko": "최대 내구도"
+              "ru": "Радиус поражения",
+              "en": "Damage range",
+              "es": "Alcance del daño",
+              "fr": "Portée des dégâts",
+              "ko": "피해 범위"
             }
           },
-          "value": 100,
+          "value": 1,
           "formatted": {
             "value": {
-              "ru": "100%",
-              "en": "100%",
-              "es": "100%",
-              "fr": "100%",
-              "ko": "100%"
+              "ru": "1 м",
+              "en": "1 m",
+              "es": "1 m",
+              "fr": "1 m",
+              "ko": "1 미터"
             },
             "nameColor": "838383",
-            "valueColor": "838383"
+            "valueColor": "EEEEEE"
           }
         }
       ]

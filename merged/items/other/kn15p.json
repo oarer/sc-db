@@ -68,14 +68,14 @@
           },
           "value": {
             "type": "translation",
-            "key": "core.handbook.category.skins",
+            "key": "core.handbook.category.gear_skins",
             "args": {},
             "lines": {
-              "ru": "Косметика",
-              "en": "Cosmetics",
-              "es": "Cosméticos",
-              "fr": "Cosmétique",
-              "ko": "꾸미기"
+              "ru": "Краски и камуфляжи",
+              "en": "PAINTS AND CAMOUFLAGES:",
+              "es": "Pinturas y camuflages",
+              "fr": "Peintures et camouflages",
+              "ko": "도색 및 캐모"
             }
           }
         }
@@ -187,6 +187,21 @@
           "type": "item",
           "name": {
             "type": "translation",
+            "key": "item.arm.bars.name",
+            "args": {},
+            "lines": {
+              "ru": "Бронекостюм «Барс»",
+              "en": "Snow Leopard Armored Suit",
+              "es": "Traje blindado Leopardo de las Nieves",
+              "fr": "Combinaison Blindée « Bars »",
+              "ko": "설표 장갑 슈트"
+            }
+          }
+        },
+        {
+          "type": "item",
+          "name": {
+            "type": "translation",
             "key": "item.bag.bale.name",
             "args": {},
             "lines": {
@@ -225,6 +240,21 @@
               "es": "Contenedor Colmena",
               "fr": "Conteneur Ruche",
               "ko": "벌집 컨테이너"
+            }
+          }
+        },
+        {
+          "type": "item",
+          "name": {
+            "type": "translation",
+            "key": "item.cont.quiver.name",
+            "args": {},
+            "lines": {
+              "ru": "Контейнер «Колчан»",
+              "en": "Quiver Container",
+              "es": "Contenedor Carcaj",
+              "fr": "Conteneur « Carquois »",
+              "ko": "화살통 컨테이너"
             }
           }
         },

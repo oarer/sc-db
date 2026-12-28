@@ -51,59 +51,139 @@
             "nameColor": "838383",
             "valueColor": "838383"
           }
-        },
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "title": {
+        "type": "text",
+        "text": ""
+      },
+      "elements": [
         {
           "type": "numeric",
           "name": {
             "type": "translation",
-            "key": "core.tooltip.info.durability",
+            "key": "weapon.grenade.effect.stats.info.lifetime",
             "args": {},
             "lines": {
-              "ru": "Прочность",
-              "en": "Durability",
-              "es": "Durabilidad",
-              "fr": "Durabilité",
-              "ko": "내구도"
+              "ru": "Время до срабатывания",
+              "en": "Time until activation",
+              "es": "Tiempo hasta la activación",
+              "fr": "Délai d'activation",
+              "ko": "활성화까지 걸리는 시간"
             }
           },
-          "value": 100,
+          "value": 3,
           "formatted": {
             "value": {
-              "ru": "100%",
-              "en": "100%",
-              "es": "100%",
-              "fr": "100%",
-              "ko": "100%"
+              "ru": "3 с",
+              "en": "3 sec",
+              "es": "3 s",
+              "fr": "3 s",
+              "ko": "3초"
             },
             "nameColor": "838383",
-            "valueColor": "838383"
+            "valueColor": "EEEEEE"
           }
         },
         {
           "type": "numeric",
           "name": {
             "type": "translation",
-            "key": "core.tooltip.info.max_durability",
+            "key": "weapon.grenade.effect.stats.info.explosion_size",
             "args": {},
             "lines": {
-              "ru": "Макс. прочность",
-              "en": "Max. durability",
-              "es": "Durabilidad máx.",
-              "fr": "Durabilité Max.",
-              "ko": "최대 내구도"
+              "ru": "Радиус действия",
+              "en": "Range",
+              "es": "Alcance",
+              "fr": "Portée",
+              "ko": "범위"
             }
           },
-          "value": 100,
+          "value": 1.3,
           "formatted": {
             "value": {
-              "ru": "100%",
-              "en": "100%",
-              "es": "100%",
-              "fr": "100%",
-              "ko": "100%"
+              "ru": "1,3 м",
+              "en": "1.3 m",
+              "es": "1,3 m",
+              "fr": "1,3 m",
+              "ko": "1.3 미터"
             },
             "nameColor": "838383",
-            "valueColor": "838383"
+            "valueColor": "EEEEEE"
+          }
+        },
+        {
+          "type": "numeric",
+          "name": {
+            "type": "translation",
+            "key": "weapon.grenade.effect.stats.info.effect_duration_sec",
+            "args": {},
+            "lines": {
+              "ru": "Длительность действия",
+              "en": "Effect duration",
+              "es": "Duración del efecto",
+              "fr": "Durée de l'effet",
+              "ko": "효과 지속 시간"
+            }
+          },
+          "value": 1,
+          "formatted": {
+            "value": {
+              "ru": "1 с",
+              "en": "1 sec",
+              "es": "1 s",
+              "fr": "1 s",
+              "ko": "1초"
+            },
+            "nameColor": "838383",
+            "valueColor": "EEEEEE"
+          }
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "title": {
+        "type": "translation",
+        "key": "weapon.grenade.effect.stats.effects",
+        "args": {},
+        "lines": {
+          "ru": "Характеристики",
+          "en": "Properties",
+          "es": "Propiedades",
+          "fr": "Propriétés",
+          "ko": "특성"
+        }
+      },
+      "elements": [
+        {
+          "type": "numeric",
+          "name": {
+            "type": "translation",
+            "key": "stalker.artefact_properties.factor.goner_accumulation",
+            "args": {},
+            "lines": {
+              "ru": "Искажение",
+              "en": "Distortion",
+              "es": "Distorsión",
+              "fr": "Distorsion",
+              "ko": "왜곡"
+            }
+          },
+          "value": 1.8,
+          "formatted": {
+            "value": {
+              "ru": "1,8",
+              "en": "1.8",
+              "es": "1,8",
+              "fr": "1,8",
+              "ko": "1.8"
+            },
+            "nameColor": "C15252",
+            "valueColor": "C15252"
           }
         }
       ]

@@ -13,7 +13,7 @@
       "ko": "RIS LR-300 총열덮개"
     }
   },
-  "color": "RANK_VETERAN",
+  "color": "RANK_MASTER",
   "status": {
     "state": "NONE"
   },
@@ -41,14 +41,14 @@
           },
           "value": {
             "type": "translation",
-            "key": "core.rank.veteran",
+            "key": "core.rank.master",
             "args": {},
             "lines": {
-              "ru": "Ветеран",
-              "en": "Veteran",
-              "es": "Veterano",
-              "fr": "Vétéran",
-              "ko": "베테랑"
+              "ru": "Мастер",
+              "en": "Master",
+              "es": "Maestro",
+              "fr": "Maître",
+              "ko": "마스터"
             }
           }
         }
@@ -75,14 +75,14 @@
               "ko": "무게"
             }
           },
-          "value": 0.25,
+          "value": 0.1,
           "formatted": {
             "value": {
-              "ru": "0,25 кг",
-              "en": "0.25 kg",
-              "es": "0,25 kg",
-              "fr": "0,25 kg",
-              "ko": "0.25 kg"
+              "ru": "0,1 кг",
+              "en": "0.1 kg",
+              "es": "0,1 kg",
+              "fr": "0,1 kg",
+              "ko": "0.1 kg"
             },
             "nameColor": "838383",
             "valueColor": "838383"

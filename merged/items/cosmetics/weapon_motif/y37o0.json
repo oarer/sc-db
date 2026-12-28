@@ -1,0 +1,75 @@
+{
+  "id": "y37o0",
+  "category": "cosmetics/weapon_motif",
+  "name": {
+    "type": "translation",
+    "key": "item.19805.name",
+    "args": {},
+    "lines": {
+      "ru": "«Сосна»",
+      "en": "Pine",
+      "es": "Pino",
+      "fr": "Pin",
+      "ko": "송재"
+    }
+  },
+  "color": "DEFAULT",
+  "status": {
+    "state": "PERSONAL_ON_USE"
+  },
+  "infoBlocks": [
+    {
+      "type": "list",
+      "title": {
+        "type": "text",
+        "text": ""
+      },
+      "elements": [
+        {
+          "type": "key-value",
+          "key": {
+            "type": "translation",
+            "key": "core.tooltip.info.category",
+            "args": {},
+            "lines": {
+              "ru": "Класс",
+              "en": "Class",
+              "es": "Clase",
+              "fr": "Classe",
+              "ko": "클래스"
+            }
+          },
+          "value": {
+            "type": "translation",
+            "key": "core.handbook.category.weapon_motif",
+            "args": {},
+            "lines": {
+              "ru": "Мотивы оружия",
+              "en": "WEAPON MOTIFS",
+              "es": "Motivos de arma",
+              "fr": "Motifs d'arme",
+              "ko": "무기 장식"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "title": {
+        "type": "text",
+        "text": ""
+      },
+      "elements": []
+    },
+    {
+      "type": "list",
+      "title": {
+        "type": "text",
+        "text": ""
+      },
+      "elements": []
+    },
+    {}
+  ]
+}

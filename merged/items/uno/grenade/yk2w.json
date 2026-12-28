@@ -51,59 +51,95 @@
             "nameColor": "838383",
             "valueColor": "838383"
           }
-        },
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "title": {
+        "type": "text",
+        "text": ""
+      },
+      "elements": [
         {
           "type": "numeric",
           "name": {
             "type": "translation",
-            "key": "core.tooltip.info.durability",
+            "key": "weapon.grenade.effect.stats.info.lifetime",
             "args": {},
             "lines": {
-              "ru": "Прочность",
-              "en": "Durability",
-              "es": "Durabilidad",
-              "fr": "Durabilité",
-              "ko": "내구도"
+              "ru": "Время до срабатывания",
+              "en": "Time until activation",
+              "es": "Tiempo hasta la activación",
+              "fr": "Délai d'activation",
+              "ko": "활성화까지 걸리는 시간"
             }
           },
-          "value": 100,
+          "value": 5,
           "formatted": {
             "value": {
-              "ru": "100%",
-              "en": "100%",
-              "es": "100%",
-              "fr": "100%",
-              "ko": "100%"
+              "ru": "5 с",
+              "en": "5 sec",
+              "es": "5 s",
+              "fr": "5 s",
+              "ko": "5초"
             },
             "nameColor": "838383",
-            "valueColor": "838383"
+            "valueColor": "EEEEEE"
           }
         },
         {
           "type": "numeric",
           "name": {
             "type": "translation",
-            "key": "core.tooltip.info.max_durability",
+            "key": "weapon.grenade.effect.stats.info.explosion_size",
             "args": {},
             "lines": {
-              "ru": "Макс. прочность",
-              "en": "Max. durability",
-              "es": "Durabilidad máx.",
-              "fr": "Durabilité Max.",
-              "ko": "최대 내구도"
+              "ru": "Радиус действия",
+              "en": "Range",
+              "es": "Alcance",
+              "fr": "Portée",
+              "ko": "범위"
             }
           },
-          "value": 100,
+          "value": 4,
           "formatted": {
             "value": {
-              "ru": "100%",
-              "en": "100%",
-              "es": "100%",
-              "fr": "100%",
-              "ko": "100%"
+              "ru": "4 м",
+              "en": "4 m",
+              "es": "4 m",
+              "fr": "4 m",
+              "ko": "4 미터"
             },
             "nameColor": "838383",
-            "valueColor": "838383"
+            "valueColor": "EEEEEE"
+          }
+        },
+        {
+          "type": "numeric",
+          "name": {
+            "type": "translation",
+            "key": "weapon.grenade.effect.stats.info.effect_duration_sec",
+            "args": {},
+            "lines": {
+              "ru": "Длительность действия",
+              "en": "Effect duration",
+              "es": "Duración del efecto",
+              "fr": "Durée de l'effet",
+              "ko": "효과 지속 시간"
+            }
+          },
+          "value": 8,
+          "formatted": {
+            "value": {
+              "ru": "8 с",
+              "en": "8 sec",
+              "es": "8 s",
+              "fr": "8 s",
+              "ko": "8초"
+            },
+            "nameColor": "838383",
+            "valueColor": "EEEEEE"
           }
         }
       ]
